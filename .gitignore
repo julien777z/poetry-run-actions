@@ -216,3 +216,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Agent working files: screenshots, recordings and notes
+.agent_sources/
